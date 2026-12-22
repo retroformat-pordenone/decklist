@@ -213,7 +213,9 @@ async function contaDownload(id, pagina) {
     if (!file) continue;
     link.href = file.browser_download_url;
     if (file.download_count) {
-      link.parentElement.append(el('p', { class: 'scaricati' }, `${file.download_count.toLocaleString('it')} download`));
+      const numero = `${file.download_count.toLocaleString('it')} download`;
+      link.append(el('span', { class: 'scaricati' }, numero));
+      link.setAttribute('aria-label', `${link.getAttribute('aria-label')}, ${numero}`);
     }
   }
 }

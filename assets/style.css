@@ -110,8 +110,9 @@ summary::after {
 
 .contenuto { padding: 1.25rem 1.25rem 1.75rem; }
 .azioni { display: grid; grid-template-columns: 1fr 1fr; gap: .625rem; }
-.azioni .bottone { padding-inline: .5rem; }
-.scaricati { grid-column: 1 / -1; text-align: center; color: var(--tenue); font-variant-numeric: tabular-nums; }
+/* Alti uguali con o senza il numero dei download, che arriva dopo. */
+.azioni .bottone { flex-direction: column; min-height: 3.5rem; padding: .25rem .5rem; line-height: 1.25; }
+.scaricati { font-size: .8125rem; font-weight: 500; font-variant-numeric: tabular-nums; }
 .errore { margin-top: .75rem; }
 
 .bottone {
@@ -165,8 +166,7 @@ summary::after {
   summary > * { grid-column: auto; }
   summary::after { grid-area: auto; }
   .mazzo h2 { font-size: 1.75rem; }
-  .azioni { grid-template-columns: 11rem 11rem 1fr; align-items: center; }
-  .scaricati { grid-column: auto; text-align: right; }
+  .azioni { grid-template-columns: 11rem 11rem; justify-content: center; }
   /* Main a sinistra, Extra e Side uno sotto l'altro a destra. */
   .lista { grid-template: auto 1fr / 1fr 1fr; column-gap: 3rem; }
   .lista .main { grid-row: 1 / 3; }

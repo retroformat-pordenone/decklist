@@ -2,6 +2,7 @@ const app = document.getElementById('app');
 const annuncio = document.getElementById('annuncio');
 const NOME = 'Retroformat Pordenone';
 const TITOLO_HOME = document.title;
+const RELEASE = 'https://api.github.com/repos/retroformat-pordenone/decklist/releases/tags/';
 const GRUPPI = [['mostri', 'Mostri'], ['magie', 'Magie'], ['trappole', 'Trappole']];
 
 // I testi entrano sempre come nodi di testo, mai come HTML.
@@ -40,8 +41,8 @@ export function testoLista(mazzo) {
   return parti.join('\n\n\n');
 }
 
-function intestazione(livello, titolo, numero) {
-  return el(livello, { class: 'sezione' }, el('span', null, titolo), el('span', { class: 'numero' }, String(numero)));
+function intestazione(livello, titolo, numero, classe = 'sezione') {
+  return el(livello, { class: classe }, el('span', null, titolo), el('span', { class: 'numero' }, String(numero)));
 }
 
 function elencoCarte(carte) {
@@ -53,16 +54,15 @@ function listaMazzo(mazzo) {
   const { gruppi, main, extra, side } = sezioni(mazzo);
   return el('div', { class: 'lista' },
     main.length ? el('section', { class: 'main' }, intestazione('h3', 'Main deck', conta(main)),
-      el('div', { class: 'gruppi' }, ...gruppi.map(([nome, carte]) =>
-        el('div', { class: 'gruppo' }, el('h4', null, `${nome} (${conta(carte)})`), elencoCarte(carte))))) : null,
+      ...gruppi.map(([nome, carte]) =>
+        el('div', { class: 'gruppo' }, intestazione('h4', nome, conta(carte), `tipo ${nome.toLowerCase()}`), elencoCarte(carte)))) : null,
     extra.length ? el('section', null, intestazione('h3', 'Extra deck', conta(extra)), elencoCarte(extra)) : null,
     side.length ? el('section', null, intestazione('h3', 'Side deck', conta(side)), elencoCarte(side)) : null);
 }
 
-function bloccoMazzo(mazzo, cartella, id, nome) {
-  const { main, extra, side } = sezioni(mazzo);
+// Bottoni e carte di un mazzo.
+function contenutoMazzo(mazzo, cartella, id, nome) {
   const copia = el('button', { type: 'button', class: 'bottone secondario', 'aria-label': `Copia lista: ${nome}` }, 'Copia lista');
-  const lista = el('details', null, el('summary', null, 'Lista carte'), listaMazzo(mazzo));
   const errore = el('p', { class: 'errore', hidden: '' }, 'Copia non riuscita. Puoi selezionare le carte dalla lista qui sotto.');
 
   let timer;
@@ -79,31 +79,27 @@ function bloccoMazzo(mazzo, cartella, id, nome) {
       // Alcuni browser interni alle app bloccano gli appunti.
       copia.textContent = 'Copia lista';
       errore.hidden = false;
-      lista.open = true;
       annuncio.textContent = errore.textContent;
     }
   });
 
-  return el('article', { class: 'mazzo' },
-    el('div', { class: 'testa' },
-      el('div', null,
-        mazzo.piazzamento ? el('p', { class: 'etichetta posto' }, mazzo.piazzamento) : null,
-        // Nello showcase il nome è già il titolo della pagina.
-        el('h2', mazzo.archetipo ? null : { class: 'solo-lettori' }, nome),
-        el('p', { class: 'conteggi' }, `Main ${conta(main)} · Extra ${conta(extra)} · Side ${conta(side)}`)),
-      el('div', { class: 'azioni' },
-        el('a', {
-          class: 'bottone',
-          href: `${cartella}/${id}/${encodeURIComponent(mazzo.ydk)}`,
-          download: `${id}_${mazzo.ydk}`,
-          'aria-label': `Scarica .ydk: ${nome}`,
-        }, 'Scarica .ydk'),
-        copia)),
+  return el('div', { class: 'contenuto' },
+    el('div', { class: 'azioni' },
+      el('a', {
+        class: 'bottone',
+        href: `${cartella}/${id}/${encodeURIComponent(mazzo.ydk)}`,
+        download: `${id}_${mazzo.ydk}`,
+        'aria-label': `Scarica .ydk: ${nome}`,
+      }, 'Scarica .ydk'),
+      copia),
     errore,
-    lista);
+    listaMazzo(mazzo));
 }
 
-const mascotte = () => el('img', { src: 'assets/mascotte.png', alt: '', width: 320, height: 281 });
+const conteggi = ({ main, extra, side }) =>
+  el('p', { class: 'conteggi' }, `Main ${conta(main)} · Extra ${conta(extra)} · Side ${conta(side)}`);
+
+const mascotte = () => el('img', { src: 'assets/mascotte.webp', alt: '', width: 584, height: 512 });
 
 function paginaHome(...contenuto) {
   return el('div', { class: 'pagina home' },
@@ -115,14 +111,16 @@ function paginaHome(...contenuto) {
 
 function paginaInterna(...contenuto) {
   return el('div', { class: 'pagina' },
-    el('header', { class: 'barra' }, el('a', { class: 'marchio', href: '#' }, mascotte(), NOME)),
+    el('header', { class: 'barra' }, el('a', { class: 'marchio', href: '#' }, mascotte(), NOME), el('a', { class: 'indietro', href: '#' }, 'Home')),
     el('main', null, ...contenuto));
 }
 
-const tornaHome = () => el('a', { class: 'indietro', href: '#' }, 'Torna alla home');
+// Conta la data del torneo, non quando è stato caricato.
+const dalPiuRecente = elementi => [...elementi ?? []].sort((a, b) => b.data.localeCompare(a.data));
 
-function voce(tipo, elemento, riga) {
-  return el('li', null, el('a', { class: 'voce', href: `#${tipo}/${elemento.id}` },
+function voce(tipo, elemento, riga, recente) {
+  return el('li', null, el('a', { class: recente ? 'voce recente' : 'voce', href: `#${tipo}/${elemento.id}` },
+    recente ? el('p', { class: 'etichetta segno' }, 'Ultimo torneo') : null,
     el('p', { class: 'etichetta' }, dettagli(dataItaliana(elemento.data), elemento.luogo, elemento.formato)),
     el('h3', null, elemento.titolo),
     riga ? el('p', { class: 'conteggi' }, riga) : null));
@@ -133,20 +131,38 @@ function elenco(titolo, voci) {
 }
 
 function vistaHome(indice) {
-  const tornei = indice?.tornei ?? [];
-  const showcase = indice?.showcase ?? [];
+  const tornei = dalPiuRecente(indice?.tornei);
+  const showcase = dalPiuRecente(indice?.showcase);
   if (!tornei.length && !showcase.length) return paginaHome(el('p', { class: 'vuoto' }, 'Le prime liste arrivano presto'));
   return paginaHome(
-    tornei.length ? elenco('Tornei', tornei.map(torneo => voce('tornei', torneo, dettagli(
+    tornei.length ? elenco('Tornei', tornei.map((torneo, i) => voce('tornei', torneo, dettagli(
       torneo.partecipanti != null && quanti(torneo.partecipanti, 'partecipante', 'partecipanti'),
-      quanti(torneo.mazzi, 'mazzo', 'mazzi'))))) : null,
+      quanti(torneo.mazzi, 'mazzo', 'mazzi')), i === 0))) : null,
     showcase.length ? elenco('Deck showcase', showcase.map(deck => voce('showcase', deck))) : null);
 }
 
 function testataDettaglio(dati, ...altro) {
-  return el('div', { class: 'titolo' }, tornaHome(),
+  return el('div', { class: 'titolo' },
     el('p', { class: 'etichetta' }, dettagli(dataItaliana(dati.data), dati.luogo, dati.formato)),
     el('h1', null, dati.titolo), ...altro);
+}
+
+// Aprendo un mazzo lo porta in cima allo schermo, così la lista ha tutto lo spazio.
+// Sul clic e non su "toggle", che scatta anche con la ricerca nella pagina.
+function allineaApertura({ currentTarget }) {
+  const mazzo = currentTarget.parentElement;
+  if (mazzo.open) return; // si sta chiudendo
+  const behavior = matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
+  requestAnimationFrame(() => mazzo.scrollIntoView({ behavior }));
+}
+
+function rigaMazzo(mazzo, id) {
+  const riga = el('summary', null,
+    el('p', { class: 'etichetta posto' }, mazzo.piazzamento),
+    el('h2', null, mazzo.archetipo),
+    conteggi(sezioni(mazzo)));
+  riga.addEventListener('click', allineaApertura);
+  return el('details', { class: 'mazzo' }, riga, contenutoMazzo(mazzo, 'tornei', id, mazzo.archetipo));
 }
 
 function vistaTorneo(torneo, id) {
@@ -154,11 +170,14 @@ function vistaTorneo(torneo, id) {
   return paginaInterna(
     testataDettaglio(torneo, torneo.partecipanti != null
       ? el('p', { class: 'conteggi' }, quanti(torneo.partecipanti, 'partecipante', 'partecipanti')) : null),
-    ...mazzi.map(mazzo => bloccoMazzo(mazzo, 'tornei', id, mazzo.archetipo)));
+    el('div', { class: 'mazzi' }, ...mazzi.map(mazzo => rigaMazzo(mazzo, id))));
 }
 
 function vistaShowcase(deck, id) {
-  return paginaInterna(testataDettaglio(deck), bloccoMazzo(deck, 'showcase', id, deck.titolo));
+  return paginaInterna(
+    testataDettaglio(deck, conteggi(sezioni(deck))),
+    el('h2', { class: 'solo-lettori' }, 'Lista carte'),
+    contenutoMazzo(deck, 'showcase', id, deck.titolo));
 }
 
 function vistaMessaggio(titolo, testo, azione) {
@@ -177,13 +196,31 @@ function nonTrovata() {
     el('a', { class: 'bottone', href: '#' }, 'Torna alla home'));
 }
 
+// GitHub conta i download dei file allegati alle release (.github/workflows/download.yml).
+// Se non risponde, i link restano quelli del sito e il numero non compare.
+async function contaDownload(id, pagina) {
+  const risposta = await fetch(RELEASE + id);
+  if (!risposta.ok) return;
+  const { assets } = await risposta.json();
+  for (const link of pagina.querySelectorAll('a[download]')) {
+    const file = assets.find(({ name }) => name === link.download);
+    if (!file) continue;
+    link.href = file.browser_download_url;
+    if (file.download_count) {
+      link.parentElement.append(el('p', { class: 'scaricati' }, `${file.download_count.toLocaleString('it')} download`));
+    }
+  }
+}
+
 async function vista(hash) {
   if (hash === '' || hash === '#') return vistaHome(await leggi('data/indice.json'));
   const [, tipo, id] = hash.match(/^#(tornei|showcase)\/([\w-]+)$/) ?? [];
   if (!tipo) return nonTrovata();
   const dati = await leggi(`${tipo}/${id}/${tipo === 'tornei' ? 'torneo' : 'showcase'}.json`);
   if (!dati) return nonTrovata();
-  return tipo === 'tornei' ? vistaTorneo(dati, id) : vistaShowcase(dati, id);
+  const pagina = tipo === 'tornei' ? vistaTorneo(dati, id) : vistaShowcase(dati, id);
+  contaDownload(id, pagina).catch(() => {});
+  return pagina;
 }
 
 let ultimoGiro = 0;

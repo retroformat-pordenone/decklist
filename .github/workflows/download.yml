@@ -1,0 +1,37 @@
+# Allega ogni .ydk alla release <id>: GitHub ne conta i download e il sito mostra il numero.
+name: Contatore download
+on:
+  push:
+    branches: [main]
+    paths: ['tornei/**.ydk', 'showcase/**.ydk', '.github/workflows/download.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: download
+jobs:
+  allega:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+      - shell: bash
+        run: |
+          shopt -s nullglob
+          for cartella in tornei/*/ showcase/*/; do
+            id=$(basename "$cartella")
+            ydk=("$cartella"*.ydk)
+            [ ${#ydk[@]} -gt 0 ] || continue
+            gh release view "$id" > /dev/null 2>&1 ||
+              gh release create "$id" --title "$id" --notes "File .ydk di $id. Il sito usa questa release per contare i download."
+            presenti=$(gh api "repos/$GH_REPO/releases/tags/$id" --jq '.assets[] | "\(.digest) \(.name)"')
+            for file in "${ydk[@]}"; do
+              nome="${id}_$(basename "$file")"
+              impronta="sha256:$(sha256sum "$file" | cut -d' ' -f1)"
+              # Ricaricare un file azzera il suo conteggio: solo se è nuovo o corretto.
+              grep -qxF "$impronta $nome" <<< "$presenti" && continue
+              cp "$file" "$RUNNER_TEMP/$nome"
+              gh release upload "$id" "$RUNNER_TEMP/$nome" --clobber
+            done
+          done

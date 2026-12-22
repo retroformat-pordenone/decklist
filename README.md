@@ -9,9 +9,13 @@ GitHub Pages pubblica il branch `main` così com'è. Non c'è nessuna build.
 | Percorso | Chi lo scrive |
 |---|---|
 | `data/`, `tornei/`, `showcase/` | solo lo script `pubblica.py`, mai a mano |
-| tutto il resto (`index.html`, `404.html`, `assets/`, `.nojekyll`, `README.md`) | a mano, sono le pagine del sito |
+| tutto il resto (`index.html`, `404.html`, `assets/`, `.github/`, `.nojekyll`, `README.md`) | a mano, sono le pagine del sito |
 
 Lo script copia i dati e ricostruisce `data/indice.json`. Finché non c'è la prima pubblicazione, la home mostra "Le prime liste arrivano presto".
+
+## Contatore dei download
+
+A ogni push con nuovi `.ydk`, `.github/workflows/download.yml` li allega a una release che ha per nome l'id del torneo o dello showcase. GitHub ne conta i download e il sito mostra il numero. Non cancellare le release: il conteggio andrebbe perso. Riparte da zero anche quando un `.ydk` viene corretto.
 
 ## Link diretti
 

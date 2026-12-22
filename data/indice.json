@@ -1,0 +1,15 @@
+{
+ "aggiornato": "2026-12-22",
+ "tornei": [
+  {
+   "id": "2026-12-13-3rd-city-championship",
+   "titolo": "3rd City Championship",
+   "luogo": "Safarà (PN)",
+   "data": "2026-12-13",
+   "formato": "Edison",
+   "partecipanti": 29,
+   "mazzi": 8
+  }
+ ],
+ "showcase": []
+}

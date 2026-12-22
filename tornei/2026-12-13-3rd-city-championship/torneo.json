@@ -1,0 +1,2072 @@
+{
+ "id": "2026-12-13-3rd-city-championship",
+ "tipo": "torneo",
+ "titolo": "3rd City Championship",
+ "luogo": "Safarà (PN)",
+ "data": "2026-12-13",
+ "formato": "Edison",
+ "partecipanti": 29,
+ "mazzi": [
+  {
+   "posto": 1,
+   "piazzamento": "1º posto",
+   "archetipo": "Twilight Vayu",
+   "ydk": "1-twilight-vayu.ydk",
+   "carta": {
+    "nome": "Chaos Sorcerer",
+    "id": 9596126
+   },
+   "main": {
+    "mostri": [
+     [
+      1,
+      "Armageddon Knight",
+      28985331
+     ],
+     [
+      2,
+      "Aurkus, Lightsworn Druid",
+      7183277
+     ],
+     [
+      2,
+      "Blackwing - Sirocco the Dawn",
+      75498415
+     ],
+     [
+      2,
+      "Blackwing - Vayu the Emblem of Honor",
+      72714392
+     ],
+     [
+      1,
+      "Card Trooper",
+      85087012
+     ],
+     [
+      1,
+      "Celestia, Lightsworn Angel",
+      94381039
+     ],
+     [
+      1,
+      "Chaos Sorcerer",
+      9596126
+     ],
+     [
+      1,
+      "Dark Armed Dragon",
+      65192027
+     ],
+     [
+      1,
+      "Dark Grepher",
+      14536035
+     ],
+     [
+      1,
+      "Ehren, Lightsworn Monk",
+      44178886
+     ],
+     [
+      1,
+      "Garoth, Lightsworn Warrior",
+      59019082
+     ],
+     [
+      1,
+      "Gorz the Emissary of Darkness",
+      44330098
+     ],
+     [
+      2,
+      "Honest",
+      37742478
+     ],
+     [
+      1,
+      "Jain, Lightsworn Paladin",
+      96235275
+     ],
+     [
+      2,
+      "Judgment Dragon",
+      57774843
+     ],
+     [
+      1,
+      "Lumina, Lightsworn Summoner",
+      95503687
+     ],
+     [
+      3,
+      "Lyla, Lightsworn Sorceress",
+      22624373
+     ],
+     [
+      1,
+      "Necro Gardna",
+      4906301
+     ],
+     [
+      1,
+      "Plaguespreader Zombie",
+      33420078
+     ],
+     [
+      2,
+      "Ryko, Lightsworn Hunter",
+      21502796
+     ],
+     [
+      1,
+      "Tragoedia",
+      98777036
+     ],
+     [
+      1,
+      "Wulf, Lightsworn Beast",
+      58996430
+     ]
+    ],
+    "magie": [
+     [
+      1,
+      "Allure of Darkness",
+      1475311
+     ],
+     [
+      1,
+      "Charge of the Light Brigade",
+      94886282
+     ],
+     [
+      1,
+      "Foolish Burial",
+      81439173
+     ],
+     [
+      1,
+      "Heavy Storm",
+      19613556
+     ],
+     [
+      2,
+      "Monster Reincarnation",
+      74848038
+     ],
+     [
+      1,
+      "Reinforcement of the Army",
+      32807846
+     ],
+     [
+      3,
+      "Solar Recharge",
+      691925
+     ]
+    ],
+    "trappole": [
+     [
+      1,
+      "Mirror Force",
+      44095762
+     ],
+     [
+      1,
+      "Trap Dustshoot",
+      64697231
+     ]
+    ]
+   },
+   "extra": [
+    [
+     1,
+     "Chimeratech Fortress Dragon",
+     79229522
+    ],
+    [
+     1,
+     "Ally of Justice Catastor",
+     26593852
+    ],
+    [
+     1,
+     "Armory Arm",
+     29071332
+    ],
+    [
+     1,
+     "Black Rose Dragon",
+     73580471
+    ],
+    [
+     2,
+     "Blackwing Armed Wing",
+     76913983
+    ],
+    [
+     1,
+     "Blackwing Armor Master",
+     69031175
+    ],
+    [
+     1,
+     "Brionac, Dragon of the Ice Barrier",
+     50321796
+    ],
+    [
+     1,
+     "Colossal Fighter",
+     23693634
+    ],
+    [
+     1,
+     "Dark End Dragon",
+     88643579
+    ],
+    [
+     1,
+     "Goyo Guardian",
+     7391448
+    ],
+    [
+     1,
+     "Magical Android",
+     43385557
+    ],
+    [
+     1,
+     "Mist Wurm",
+     27315304
+    ],
+    [
+     1,
+     "Stardust Dragon",
+     44508094
+    ],
+    [
+     1,
+     "Tempest Magician",
+     63101919
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "Blackwing - Sirocco the Dawn",
+     75498415
+    ],
+    [
+     1,
+     "Cyber Dragon",
+     70095154
+    ],
+    [
+     3,
+     "D.D. Crow",
+     24508238
+    ],
+    [
+     1,
+     "Cold Wave",
+     60682203
+    ],
+    [
+     1,
+     "Lightning Vortex",
+     69162969
+    ],
+    [
+     1,
+     "Mystical Space Typhoon",
+     5318639
+    ],
+    [
+     2,
+     "Deck Devastation Virus",
+     35027493
+    ],
+    [
+     2,
+     "Royal Decree",
+     51452091
+    ],
+    [
+     2,
+     "Royal Oppression",
+     93016201
+    ],
+    [
+     1,
+     "Torrential Tribute",
+     53582587
+    ]
+   ]
+  },
+  {
+   "posto": 2,
+   "piazzamento": "2º posto",
+   "archetipo": "Machina Gadget",
+   "ydk": "2-machina-gadget.ydk",
+   "carta": {
+    "nome": "Machina Fortress",
+    "id": 5556499
+   },
+   "main": {
+    "mostri": [
+     [
+      3,
+      "Green Gadget",
+      41172955
+     ],
+     [
+      3,
+      "Red Gadget",
+      86445415
+     ],
+     [
+      2,
+      "Yellow Gadget",
+      13839120
+     ],
+     [
+      3,
+      "Machina Fortress",
+      5556499
+     ],
+     [
+      1,
+      "Machina Force",
+      58054262
+     ],
+     [
+      3,
+      "Machina Gearframe",
+      42940404
+     ],
+     [
+      1,
+      "Scrap Recycler",
+      4334811
+     ],
+     [
+      1,
+      "Jinzo",
+      77585513
+     ]
+    ],
+    "magie": [
+     [
+      1,
+      "Giant Trunade",
+      42703248
+     ],
+     [
+      1,
+      "Lightning Vortex",
+      69162969
+     ],
+     [
+      1,
+      "Mystical Space Typhoon",
+      5318639
+     ],
+     [
+      1,
+      "Heavy Storm",
+      19613556
+     ],
+     [
+      1,
+      "Limiter Removal",
+      23171610
+     ],
+     [
+      3,
+      "Solidarity",
+      86780027
+     ],
+     [
+      3,
+      "Smashing Ground",
+      97169186
+     ]
+    ],
+    "trappole": [
+     [
+      2,
+      "Bottomless Trap Hole",
+      29401950
+     ],
+     [
+      2,
+      "Dimensional Prison",
+      70342110
+     ],
+     [
+      2,
+      "Compulsory Evacuation Device",
+      94192409
+     ],
+     [
+      2,
+      "Horn of Heaven",
+      98069388
+     ],
+     [
+      1,
+      "Magic Cylinder",
+      62279055
+     ],
+     [
+      1,
+      "Mirror Force",
+      44095762
+     ],
+     [
+      1,
+      "Scrap-Iron Scarecrow",
+      98427577
+     ],
+     [
+      1,
+      "Dark Bribe",
+      77538567
+     ],
+     [
+      1,
+      "Solemn Judgment",
+      41420027
+     ],
+     [
+      1,
+      "Torrential Tribute",
+      53582587
+     ],
+     [
+      1,
+      "Starlight Road",
+      58120309
+     ],
+     [
+      1,
+      "Trap Stun",
+      59616123
+     ],
+     [
+      1,
+      "Seven Tools of the Bandit",
+      3819470
+     ]
+    ]
+   },
+   "extra": [
+    [
+     2,
+     "Stardust Dragon",
+     44508094
+    ],
+    [
+     2,
+     "Chimeratech Fortress Dragon",
+     79229522
+    ]
+   ],
+   "side": [
+    [
+     1,
+     "Cyber Dragon",
+     70095154
+    ],
+    [
+     1,
+     "My Body as a Shield",
+     69279219
+    ],
+    [
+     1,
+     "Twister",
+     45939841
+    ],
+    [
+     2,
+     "Mask of Restrict",
+     29549364
+    ],
+    [
+     2,
+     "Light-Imprisoning Mirror",
+     53341729
+    ],
+    [
+     2,
+     "Shadow-Imprisoning Mirror",
+     99735427
+    ],
+    [
+     2,
+     "Imperial Iron Wall",
+     30459350
+    ],
+    [
+     2,
+     "Royal Oppression",
+     93016201
+    ],
+    [
+     1,
+     "Dust Tornado",
+     60082869
+    ],
+    [
+     1,
+     "The Transmigration Prophecy",
+     46652477
+    ]
+   ]
+  },
+  {
+   "posto": 3,
+   "piazzamento": "3º posto",
+   "archetipo": "Chain Burn",
+   "ydk": "3-chain-burn.ydk",
+   "carta": {
+    "nome": "Chain Strike",
+    "id": 91623717
+   },
+   "main": {
+    "mostri": [
+     [
+      3,
+      "Battle Fader",
+      19665973
+     ],
+     [
+      3,
+      "Cyber Valley",
+      3657444
+     ],
+     [
+      1,
+      "Gorz the Emissary of Darkness",
+      44330098
+     ],
+     [
+      2,
+      "Lava Golem",
+      102380
+     ],
+     [
+      1,
+      "Morphing Jar",
+      33508719
+     ]
+    ],
+    "magie": [
+     [
+      1,
+      "Brain Control",
+      87910978
+     ],
+     [
+      2,
+      "Chain Strike",
+      91623717
+     ],
+     [
+      1,
+      "Scapegoat",
+      73915051
+     ]
+    ],
+    "trappole": [
+     [
+      3,
+      "Accumulated Fortune",
+      98444741
+     ],
+     [
+      3,
+      "Dimension Wall",
+      67095270
+     ],
+     [
+      1,
+      "Ceasefire",
+      36468556
+     ],
+     [
+      2,
+      "Jar of Greed",
+      83968380
+     ],
+     [
+      3,
+      "Just Desserts",
+      24068492
+     ],
+     [
+      2,
+      "Legacy of Yata-Garasu",
+      30461781
+     ],
+     [
+      1,
+      "Magic Cylinder",
+      62279055
+     ],
+     [
+      1,
+      "Ojama Trio",
+      29843091
+     ],
+     [
+      3,
+      "Reckless Greed",
+      37576645
+     ],
+     [
+      1,
+      "Scrubbed Raid",
+      79205581
+     ],
+     [
+      3,
+      "Secret Barrel",
+      27053506
+     ],
+     [
+      3,
+      "Threatening Roar",
+      36361633
+     ]
+    ]
+   },
+   "extra": [
+    [
+     2,
+     "Chimeratech Fortress Dragon",
+     79229522
+    ],
+    [
+     1,
+     "Ally of Justice Catastor",
+     26593852
+    ],
+    [
+     1,
+     "Arcanite Magician",
+     31924889
+    ],
+    [
+     1,
+     "Avenging Knight Parshath",
+     69514125
+    ],
+    [
+     1,
+     "Black Rose Dragon",
+     73580471
+    ],
+    [
+     1,
+     "Brionac, Dragon of the Ice Barrier",
+     50321796
+    ],
+    [
+     1,
+     "Goyo Guardian",
+     7391448
+    ],
+    [
+     1,
+     "Flamvell Uruquizas",
+     53714009
+    ],
+    [
+     1,
+     "Colossal Fighter",
+     23693634
+    ],
+    [
+     1,
+     "Dark End Dragon",
+     88643579
+    ],
+    [
+     1,
+     "Thought Ruler Archfiend",
+     70780151
+    ],
+    [
+     1,
+     "Tempest Magician",
+     63101919
+    ],
+    [
+     1,
+     "Stardust Dragon",
+     44508094
+    ],
+    [
+     1,
+     "Magical Android",
+     43385557
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "Blackwing - Sirocco the Dawn",
+     75498415
+    ],
+    [
+     2,
+     "Breaker the Magical Warrior",
+     71413901
+    ],
+    [
+     2,
+     "Caius the Shadow Monarch",
+     9748752
+    ],
+    [
+     2,
+     "Cyber Dragon",
+     70095154
+    ],
+    [
+     1,
+     "Volcanic Queen",
+     63014935
+    ],
+    [
+     1,
+     "Mystical Space Typhoon",
+     5318639
+    ],
+    [
+     1,
+     "Smashing Ground",
+     97169186
+    ],
+    [
+     2,
+     "Soul Exchange",
+     68005187
+    ],
+    [
+     2,
+     "Dark Bribe",
+     77538567
+    ]
+   ]
+  },
+  {
+   "posto": 4,
+   "piazzamento": "4º posto",
+   "archetipo": "Gladiator Beast",
+   "ydk": "4-gladiator-beast.ydk",
+   "carta": {
+    "nome": "Gladiator Beast Heraklinos",
+    "id": 27346636
+   },
+   "main": {
+    "mostri": [
+     [
+      2,
+      "Elemental HERO Prisma",
+      89312388
+     ],
+     [
+      1,
+      "Gladiator Beast Bestiari",
+      41470137
+     ],
+     [
+      2,
+      "Gladiator Beast Darius",
+      25924653
+     ],
+     [
+      2,
+      "Gladiator Beast Equeste",
+      57731460
+     ],
+     [
+      2,
+      "Gladiator Beast Laquari",
+      78868776
+     ],
+     [
+      1,
+      "Gladiator Beast Murmillo",
+      5975022
+     ],
+     [
+      1,
+      "Gladiator Beast Retiari",
+      612115
+     ],
+     [
+      2,
+      "Gladiator Beast Samnite",
+      2619149
+     ],
+     [
+      1,
+      "Gladiator Beast Secutor",
+      77642288
+     ],
+     [
+      1,
+      "Rescue Cat",
+      14878871
+     ],
+     [
+      3,
+      "Test Tiger",
+      92373006
+     ]
+    ],
+    "magie": [
+     [
+      3,
+      "Book of Moon",
+      14087893
+     ],
+     [
+      1,
+      "Cold Wave",
+      60682203
+     ],
+     [
+      1,
+      "Heavy Storm",
+      19613556
+     ],
+     [
+      1,
+      "Smashing Ground",
+      97169186
+     ]
+    ],
+    "trappole": [
+     [
+      2,
+      "Bottomless Trap Hole",
+      29401950
+     ],
+     [
+      1,
+      "Call of the Haunted",
+      97077563
+     ],
+     [
+      2,
+      "Compulsory Evacuation Device",
+      94192409
+     ],
+     [
+      3,
+      "Dimensional Prison",
+      70342110
+     ],
+     [
+      3,
+      "Gladiator Beast War Chariot",
+      96216229
+     ],
+     [
+      1,
+      "Mirror Force",
+      44095762
+     ],
+     [
+      1,
+      "Solemn Judgment",
+      41420027
+     ],
+     [
+      1,
+      "Starlight Road",
+      58120309
+     ],
+     [
+      1,
+      "Torrential Tribute",
+      53582587
+     ],
+     [
+      1,
+      "Trap Dustshoot",
+      64697231
+     ],
+     [
+      3,
+      "Trap Stun",
+      59616123
+     ],
+     [
+      1,
+      "Waboku",
+      12607053
+     ]
+    ]
+   },
+   "extra": [
+    [
+     2,
+     "Chimeratech Fortress Dragon",
+     79229522
+    ],
+    [
+     3,
+     "Gladiator Beast Gyzarus",
+     48156348
+    ],
+    [
+     3,
+     "Gladiator Beast Heraklinos",
+     27346636
+    ],
+    [
+     1,
+     "Ally of Justice Catastor",
+     26593852
+    ],
+    [
+     1,
+     "Black Rose Dragon",
+     73580471
+    ],
+    [
+     1,
+     "Blackwing Armor Master",
+     69031175
+    ],
+    [
+     1,
+     "Brionac, Dragon of the Ice Barrier",
+     50321796
+    ],
+    [
+     1,
+     "Goyo Guardian",
+     7391448
+    ],
+    [
+     1,
+     "Stardust Dragon",
+     44508094
+    ],
+    [
+     1,
+     "Mist Wurm",
+     27315304
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "Consecrated Light",
+     2980764
+    ],
+    [
+     2,
+     "Cyber Dragon",
+     70095154
+    ],
+    [
+     2,
+     "D.D. Crow",
+     24508238
+    ],
+    [
+     1,
+     "Gladiator Beast Retiari",
+     612115
+    ],
+    [
+     1,
+     "Gorz the Emissary of Darkness",
+     44330098
+    ],
+    [
+     1,
+     "Brain Control",
+     87910978
+    ],
+    [
+     1,
+     "Mystical Space Typhoon",
+     5318639
+    ],
+    [
+     1,
+     "Smashing Ground",
+     97169186
+    ],
+    [
+     1,
+     "Light-Imprisoning Mirror",
+     53341729
+    ],
+    [
+     1,
+     "Trap Hole",
+     4206964
+    ],
+    [
+     2,
+     "Dust Tornado",
+     60082869
+    ]
+   ]
+  },
+  {
+   "posto": 5,
+   "piazzamento": "Top 8",
+   "archetipo": "Blackwing",
+   "ydk": "5-blackwing.ydk",
+   "carta": {
+    "nome": "Blackwing - Gale the Whirlwind",
+    "id": 2009101
+   },
+   "main": {
+    "mostri": [
+     [
+      1,
+      "Dark Armed Dragon",
+      65192027
+     ],
+     [
+      1,
+      "Gorz the Emissary of Darkness",
+      44330098
+     ],
+     [
+      3,
+      "Blackwing - Sirocco the Dawn",
+      75498415
+     ],
+     [
+      3,
+      "Blackwing - Shura the Blue Flame",
+      58820853
+     ],
+     [
+      3,
+      "Blackwing - Bora the Spear",
+      49003716
+     ],
+     [
+      3,
+      "Blackwing - Kalut the Moon Shadow",
+      85215458
+     ],
+     [
+      1,
+      "Blackwing - Gale the Whirlwind",
+      2009101
+     ],
+     [
+      3,
+      "Blackwing - Blizzard the Far North",
+      22835145
+     ],
+     [
+      1,
+      "Blackwing - Vayu the Emblem of Honor",
+      72714392
+     ]
+    ],
+    "magie": [
+     [
+      1,
+      "Allure of Darkness",
+      1475311
+     ],
+     [
+      1,
+      "Heavy Storm",
+      19613556
+     ],
+     [
+      1,
+      "Mystical Space Typhoon",
+      5318639
+     ],
+     [
+      2,
+      "Black Whirlwind",
+      91351370
+     ],
+     [
+      1,
+      "Brain Control",
+      87910978
+     ],
+     [
+      1,
+      "My Body as a Shield",
+      69279219
+     ]
+    ],
+    "trappole": [
+     [
+      3,
+      "Icarus Attack",
+      53567095
+     ],
+     [
+      2,
+      "Bottomless Trap Hole",
+      29401950
+     ],
+     [
+      1,
+      "Mirror Force",
+      44095762
+     ],
+     [
+      1,
+      "Trap Dustshoot",
+      64697231
+     ],
+     [
+      1,
+      "Torrential Tribute",
+      53582587
+     ],
+     [
+      3,
+      "Jar of Greed",
+      83968380
+     ],
+     [
+      1,
+      "Solemn Judgment",
+      41420027
+     ],
+     [
+      2,
+      "Dimensional Prison",
+      70342110
+     ]
+    ]
+   },
+   "extra": [
+    [
+     2,
+     "Blackwing Armed Wing",
+     76913983
+    ],
+    [
+     1,
+     "Blackwing Armor Master",
+     69031175
+    ],
+    [
+     1,
+     "Blackwing - Silverwind the Ascendant",
+     33236860
+    ],
+    [
+     1,
+     "Stardust Dragon",
+     44508094
+    ],
+    [
+     1,
+     "Ally of Justice Catastor",
+     26593852
+    ],
+    [
+     1,
+     "Dark End Dragon",
+     88643579
+    ],
+    [
+     1,
+     "Colossal Fighter",
+     23693634
+    ],
+    [
+     1,
+     "Black Rose Dragon",
+     73580471
+    ],
+    [
+     1,
+     "Chimeratech Fortress Dragon",
+     79229522
+    ],
+    [
+     1,
+     "Magical Android",
+     43385557
+    ],
+    [
+     1,
+     "Goyo Guardian",
+     7391448
+    ],
+    [
+     1,
+     "Brionac, Dragon of the Ice Barrier",
+     50321796
+    ],
+    [
+     1,
+     "Thought Ruler Archfiend",
+     70780151
+    ],
+    [
+     1,
+     "Mist Wurm",
+     27315304
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "Cyber Dragon",
+     70095154
+    ],
+    [
+     2,
+     "Royal Oppression",
+     93016201
+    ],
+    [
+     2,
+     "D.D. Crow",
+     24508238
+    ],
+    [
+     2,
+     "Pulling the Rug",
+     34717238
+    ],
+    [
+     1,
+     "Fissure",
+     66788016
+    ],
+    [
+     3,
+     "Dust Tornado",
+     60082869
+    ],
+    [
+     1,
+     "Fossil Dyna Pachycephalo",
+     42009836
+    ],
+    [
+     1,
+     "Soul Release",
+     5758500
+    ],
+    [
+     1,
+     "Seven Tools of the Bandit",
+     3819470
+    ]
+   ]
+  },
+  {
+   "posto": 6,
+   "piazzamento": "Top 8",
+   "archetipo": "Vayu Turbo",
+   "ydk": "6-vayu-turbo.ydk",
+   "carta": {
+    "nome": "Blackwing - Vayu the Emblem of Honor",
+    "id": 72714392
+   },
+   "main": {
+    "mostri": [
+     [
+      2,
+      "Armageddon Knight",
+      28985331
+     ],
+     [
+      1,
+      "Blackwing - Gale the Whirlwind",
+      2009101
+     ],
+     [
+      3,
+      "Blackwing - Sirocco the Dawn",
+      75498415
+     ],
+     [
+      3,
+      "Blackwing - Vayu the Emblem of Honor",
+      72714392
+     ],
+     [
+      2,
+      "Caius the Shadow Monarch",
+      9748752
+     ],
+     [
+      1,
+      "Card Trooper",
+      85087012
+     ],
+     [
+      1,
+      "Dark Armed Dragon",
+      65192027
+     ],
+     [
+      3,
+      "Dark Grepher",
+      14536035
+     ],
+     [
+      1,
+      "Gorz the Emissary of Darkness",
+      44330098
+     ],
+     [
+      1,
+      "Necro Gardna",
+      4906301
+     ],
+     [
+      1,
+      "Plaguespreader Zombie",
+      33420078
+     ],
+     [
+      3,
+      "Ryko, Lightsworn Hunter",
+      21502796
+     ],
+     [
+      1,
+      "Super-Nimble Mega Hamster",
+      5220687
+     ]
+    ],
+    "magie": [
+     [
+      1,
+      "Allure of Darkness",
+      1475311
+     ],
+     [
+      1,
+      "Brain Control",
+      87910978
+     ],
+     [
+      1,
+      "Burial from a Different Dimension",
+      48976825
+     ],
+     [
+      1,
+      "Charge of the Light Brigade",
+      94886282
+     ],
+     [
+      1,
+      "Heavy Storm",
+      19613556
+     ],
+     [
+      1,
+      "Mystical Space Typhoon",
+      5318639
+     ],
+     [
+      1,
+      "Reinforcement of the Army",
+      32807846
+     ]
+    ],
+    "trappole": [
+     [
+      2,
+      "Bottomless Trap Hole",
+      29401950
+     ],
+     [
+      2,
+      "Deck Devastation Virus",
+      35027493
+     ],
+     [
+      1,
+      "Dimensional Prison",
+      70342110
+     ],
+     [
+      1,
+      "Mirror Force",
+      44095762
+     ],
+     [
+      1,
+      "Return from the Different Dimension",
+      27174286
+     ],
+     [
+      1,
+      "Solemn Judgment",
+      41420027
+     ],
+     [
+      1,
+      "Torrential Tribute",
+      53582587
+     ],
+     [
+      1,
+      "Trap Dustshoot",
+      64697231
+     ]
+    ]
+   },
+   "extra": [
+    [
+     1,
+     "Chimeratech Fortress Dragon",
+     79229522
+    ],
+    [
+     1,
+     "Ally of Justice Catastor",
+     26593852
+    ],
+    [
+     1,
+     "Armory Arm",
+     29071332
+    ],
+    [
+     1,
+     "Black Rose Dragon",
+     73580471
+    ],
+    [
+     1,
+     "Blackwing - Silverwind the Ascendant",
+     33236860
+    ],
+    [
+     2,
+     "Blackwing Armed Wing",
+     76913983
+    ],
+    [
+     2,
+     "Blackwing Armor Master",
+     69031175
+    ],
+    [
+     1,
+     "Brionac, Dragon of the Ice Barrier",
+     50321796
+    ],
+    [
+     1,
+     "Colossal Fighter",
+     23693634
+    ],
+    [
+     1,
+     "Dark End Dragon",
+     88643579
+    ],
+    [
+     1,
+     "Goyo Guardian",
+     7391448
+    ],
+    [
+     1,
+     "Stardust Dragon",
+     44508094
+    ],
+    [
+     1,
+     "Thought Ruler Archfiend",
+     70780151
+    ]
+   ],
+   "side": [
+    [
+     2,
+     "Cyber Dragon",
+     70095154
+    ],
+    [
+     2,
+     "D.D. Crow",
+     24508238
+    ],
+    [
+     2,
+     "Fossil Dyna Pachycephalo",
+     42009836
+    ],
+    [
+     1,
+     "Kycoo the Ghost Destroyer",
+     88240808
+    ],
+    [
+     1,
+     "Lightning Vortex",
+     69162969
+    ],
+    [
+     1,
+     "Mind Control",
+     37520316
+    ],
+    [
+     2,
+     "Dust Tornado",
+     60082869
+    ],
+    [
+     2,
+     "Pulling the Rug",
+     34717238
+    ],
+    [
+     2,
+     "Royal Oppression",
+     93016201
+    ]
+   ]
+  },
+  {
+   "posto": 7,
+   "piazzamento": "Top 8",
+   "archetipo": "Dragon Turbo",
+   "ydk": "7-dragon-turbo.ydk",
+   "carta": {
+    "nome": "Red-Eyes Darkness Metal Dragon",
+    "id": 88264978
+   },
+   "main": {
+    "mostri": [
+     [
+      3,
+      "Red-Eyes Darkness Metal Dragon",
+      88264978
+     ],
+     [
+      3,
+      "Debris Dragon",
+      14943837
+     ],
+     [
+      3,
+      "The White Stone of Legend",
+      79814787
+     ],
+     [
+      1,
+      "Flamvell Guard",
+      21615956
+     ],
+     [
+      3,
+      "Blue-Eyes White Dragon",
+      89631139
+     ],
+     [
+      1,
+      "Koa'ki Meiru Drago",
+      12435193
+     ],
+     [
+      1,
+      "Tragoedia",
+      98777036
+     ],
+     [
+      3,
+      "Vortex Trooper",
+      7736719
+     ]
+    ],
+    "magie": [
+     [
+      1,
+      "Future Fusion",
+      77565204
+     ],
+     [
+      1,
+      "Instant Fusion",
+      1845204
+     ],
+     [
+      1,
+      "Symbol of Heritage",
+      45305419
+     ],
+     [
+      3,
+      "Trade-In",
+      38120068
+     ],
+     [
+      3,
+      "Cards of Consonance",
+      39701395
+     ],
+     [
+      3,
+      "Super Rejuvenation",
+      27770341
+     ],
+     [
+      2,
+      "Magical Stone Excavation",
+      98494543
+     ],
+     [
+      1,
+      "Card Destruction",
+      72892473
+     ],
+     [
+      1,
+      "Pot of Avarice",
+      67169062
+     ],
+     [
+      1,
+      "Heavy Storm",
+      19613556
+     ],
+     [
+      1,
+      "Giant Trunade",
+      42703248
+     ]
+    ],
+    "trappole": [
+     [
+      3,
+      "Reckless Greed",
+      37576645
+     ],
+     [
+      1,
+      "Torrential Tribute",
+      53582587
+     ]
+    ]
+   },
+   "extra": [
+    [
+     1,
+     "Five-Headed Dragon",
+     99267150
+    ],
+    [
+     1,
+     "Dragoness the Wicked Knight",
+     70681994
+    ],
+    [
+     1,
+     "Darkfire Dragon",
+     17881964
+    ],
+    [
+     1,
+     "Ojama Knight",
+     40391316
+    ],
+    [
+     1,
+     "Musician King",
+     56907389
+    ],
+    [
+     1,
+     "Armory Arm",
+     29071332
+    ],
+    [
+     1,
+     "Ally of Justice Catastor",
+     26593852
+    ],
+    [
+     1,
+     "Brionac, Dragon of the Ice Barrier",
+     50321796
+    ],
+    [
+     1,
+     "Goyo Guardian",
+     7391448
+    ],
+    [
+     1,
+     "Iron Chain Dragon",
+     19974580
+    ],
+    [
+     1,
+     "Tempest Magician",
+     63101919
+    ],
+    [
+     1,
+     "Black Rose Dragon",
+     73580471
+    ],
+    [
+     1,
+     "Ancient Fairy Dragon",
+     25862681
+    ],
+    [
+     1,
+     "Stardust Dragon",
+     44508094
+    ],
+    [
+     1,
+     "Trident Dragion",
+     39402797
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "D.D. Crow",
+     24508238
+    ],
+    [
+     1,
+     "Battle Fader",
+     19665973
+    ],
+    [
+     1,
+     "Prime Material Dragon",
+     12298909
+    ],
+    [
+     1,
+     "Lightning Vortex",
+     69162969
+    ],
+    [
+     1,
+     "Offerings to the Doomed",
+     19230408
+    ],
+    [
+     1,
+     "Book of Moon",
+     14087893
+    ],
+    [
+     2,
+     "Divine Wrath",
+     49010598
+    ],
+    [
+     1,
+     "Mirror Force",
+     44095762
+    ],
+    [
+     2,
+     "Royal Oppression",
+     93016201
+    ],
+    [
+     2,
+     "Royal Decree",
+     51452091
+    ]
+   ]
+  },
+  {
+   "posto": 8,
+   "piazzamento": "Top 8",
+   "archetipo": "Machina Control",
+   "ydk": "8-machina-control.ydk",
+   "carta": {
+    "nome": "Machina Gearframe",
+    "id": 42940404
+   },
+   "main": {
+    "mostri": [
+     [
+      1,
+      "Blackwing - Gale the Whirlwind",
+      2009101
+     ],
+     [
+      2,
+      "Caius the Shadow Monarch",
+      9748752
+     ],
+     [
+      1,
+      "Card Trooper",
+      85087012
+     ],
+     [
+      1,
+      "Chaos Sorcerer",
+      9596126
+     ],
+     [
+      2,
+      "Cyber Dragon",
+      70095154
+     ],
+     [
+      1,
+      "D.D. Crow",
+      24508238
+     ],
+     [
+      1,
+      "Gorz the Emissary of Darkness",
+      44330098
+     ],
+     [
+      1,
+      "Lyla, Lightsworn Sorceress",
+      22624373
+     ],
+     [
+      2,
+      "Machina Force",
+      58054262
+     ],
+     [
+      3,
+      "Machina Fortress",
+      5556499
+     ],
+     [
+      3,
+      "Machina Gearframe",
+      42940404
+     ],
+     [
+      1,
+      "Plaguespreader Zombie",
+      33420078
+     ],
+     [
+      3,
+      "Ryko, Lightsworn Hunter",
+      21502796
+     ],
+     [
+      3,
+      "Super-Nimble Mega Hamster",
+      5220687
+     ],
+     [
+      1,
+      "Tragoedia",
+      98777036
+     ]
+    ],
+    "magie": [
+     [
+      1,
+      "Brain Control",
+      87910978
+     ],
+     [
+      1,
+      "Charge of the Light Brigade",
+      94886282
+     ],
+     [
+      1,
+      "Heavy Storm",
+      19613556
+     ],
+     [
+      1,
+      "Mystical Space Typhoon",
+      5318639
+     ],
+     [
+      3,
+      "Pot of Avarice",
+      67169062
+     ]
+    ],
+    "trappole": [
+     [
+      2,
+      "Bottomless Trap Hole",
+      29401950
+     ],
+     [
+      3,
+      "Compulsory Evacuation Device",
+      94192409
+     ],
+     [
+      3,
+      "Dimensional Prison",
+      70342110
+     ],
+     [
+      1,
+      "Mirror Force",
+      44095762
+     ],
+     [
+      1,
+      "Torrential Tribute",
+      53582587
+     ],
+     [
+      1,
+      "Trap Dustshoot",
+      64697231
+     ]
+    ]
+   },
+   "extra": [
+    [
+     1,
+     "Chimeratech Fortress Dragon",
+     79229522
+    ],
+    [
+     1,
+     "Ally of Justice Catastor",
+     26593852
+    ],
+    [
+     1,
+     "Armory Arm",
+     29071332
+    ],
+    [
+     1,
+     "Black Rose Dragon",
+     73580471
+    ],
+    [
+     1,
+     "Blackwing Armor Master",
+     69031175
+    ],
+    [
+     1,
+     "Brionac, Dragon of the Ice Barrier",
+     50321796
+    ],
+    [
+     1,
+     "Colossal Fighter",
+     23693634
+    ],
+    [
+     1,
+     "Dark End Dragon",
+     88643579
+    ],
+    [
+     1,
+     "Flamvell Uruquizas",
+     53714009
+    ],
+    [
+     1,
+     "Goyo Guardian",
+     7391448
+    ],
+    [
+     1,
+     "Magical Android",
+     43385557
+    ],
+    [
+     1,
+     "Red Dragon Archfiend",
+     70902743
+    ],
+    [
+     1,
+     "Stardust Dragon",
+     44508094
+    ],
+    [
+     1,
+     "Thought Ruler Archfiend",
+     70780151
+    ],
+    [
+     1,
+     "XX-Saber Gottoms",
+     52352005
+    ]
+   ],
+   "side": [
+    [
+     3,
+     "Consecrated Light",
+     2980764
+    ],
+    [
+     2,
+     "D.D. Crow",
+     24508238
+    ],
+    [
+     2,
+     "Fossil Dyna Pachycephalo",
+     42009836
+    ],
+    [
+     2,
+     "Kycoo the Ghost Destroyer",
+     88240808
+    ],
+    [
+     2,
+     "Lightning Vortex",
+     69162969
+    ],
+    [
+     1,
+     "Soul Release",
+     5758500
+    ],
+    [
+     1,
+     "Twister",
+     45939841
+    ],
+    [
+     2,
+     "Dust Tornado",
+     60082869
+    ]
+   ]
+  }
+ ]
+}

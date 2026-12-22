@@ -1,6 +1,6 @@
 # Decklist di Retroformat Pordenone
 
-Archivio di @retroformat_pordenone con le decklist dei tornei Edison: https://retroformat-pordenone.github.io/decklist/
+Archivio di @retroformat_pordenone con le decklist dei tornei: https://retroformat-pordenone.github.io/decklist/
 
 GitHub Pages pubblica il branch `main` così com'è. Non c'è nessuna build.
 

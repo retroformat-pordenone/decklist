@@ -8,10 +8,12 @@ GitHub Pages pubblica il branch `main` così com'è. Non c'è nessuna build.
 
 | Percorso | Chi lo scrive |
 |---|---|
-| `data/`, `tornei/`, `showcase/` | solo lo script `pubblica.py`, mai a mano |
+| `data/`, `tornei/`, `showcase/`, `carte/` | solo lo script `pubblica.py`, mai a mano |
 | tutto il resto (`index.html`, `404.html`, `assets/`, `.github/`, `.nojekyll`, `README.md`) | a mano, sono le pagine del sito |
 
 Lo script copia i dati e ricostruisce `data/indice.json`. Finché non c'è la prima pubblicazione, la home mostra "Le prime liste arrivano presto".
+
+`carte/<passcode>.webp` sono le immagini intere delle carte (600 px), comuni a tutte le liste: si aprono dal nome della carta, col mouse o con un tocco. Ognuna si carica solo quando serve.
 
 ## Contatore dei download
 

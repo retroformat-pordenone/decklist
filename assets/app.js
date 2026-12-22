@@ -46,8 +46,9 @@ function intestazione(livello, titolo, numero, classe = 'sezione') {
 }
 
 function elencoCarte(carte) {
-  return el('ul', { class: 'carte', lang: 'en' }, ...carte.map(([copie, nome]) =>
-    el('li', null, el('span', { class: 'copie' }, String(copie)), ' ', el('span', null, nome))));
+  return el('ul', { class: 'carte', lang: 'en' }, ...carte.map(([copie, nome, id]) =>
+    el('li', null, el('span', { class: 'copie' }, String(copie)), ' ',
+      el('a', { class: 'nome', href: `carte/${id}.webp`, 'aria-haspopup': 'dialog' }, nome))));
 }
 
 function listaMazzo(mazzo) {
@@ -93,6 +94,7 @@ function contenutoMazzo(mazzo, cartella, id, nome) {
       }, 'Scarica .ydk'),
       copia),
     errore,
+    el('p', { class: 'aiuto' }, 'Tocca il nome di una carta per vederla'),
     listaMazzo(mazzo));
 }
 
@@ -231,9 +233,58 @@ async function vista(hash) {
   return pagina;
 }
 
+// La carta grande: col mouse compare accanto al nome, con un clic o un tocco si apre in primo piano.
+const accanto = el('div', { class: 'accanto', 'aria-hidden': 'true', hidden: '' });
+const primoPiano = el('dialog', { class: 'primo-piano' });
+document.body.append(accanto, primoPiano);
+let attesa;
+
+const carta = nome => el('img', { src: nome.href, alt: nome.textContent, width: 600, height: 875 });
+
+function nascondiAccanto() {
+  clearTimeout(attesa);
+  accanto.hidden = true;
+}
+
+function mostraAccanto(nome) {
+  accanto.replaceChildren(carta(nome));
+  accanto.hidden = false;
+  const riga = nome.getBoundingClientRect();
+  const { offsetWidth: larga, offsetHeight: alta } = accanto;
+  const { clientWidth, clientHeight } = document.documentElement;
+  const x = riga.left < clientWidth / 2 ? riga.right + 16 : riga.left - larga - 16;
+  const y = riga.top + riga.height / 2 - alta / 2;
+  accanto.style.left = `${Math.max(8, Math.min(x, clientWidth - larga - 8))}px`;
+  accanto.style.top = `${Math.max(8, Math.min(y, clientHeight - alta - 8))}px`;
+}
+
+app.addEventListener('pointerover', ({ target, pointerType }) => {
+  nascondiAccanto();
+  const nome = target.closest('.nome');
+  // La breve attesa evita di caricare tutte le carte su cui si passa scorrendo la lista.
+  if (nome && pointerType === 'mouse') attesa = setTimeout(mostraAccanto, 120, nome);
+});
+app.addEventListener('pointerleave', nascondiAccanto);
+addEventListener('scroll', nascondiAccanto, { passive: true });
+
+app.addEventListener('click', evento => {
+  const nome = evento.target.closest('.nome');
+  if (!nome || evento.ctrlKey || evento.metaKey || evento.shiftKey) return;
+  evento.preventDefault();
+  nascondiAccanto();
+  primoPiano.replaceChildren(carta(nome), el('button', { type: 'button', class: 'bottone secondario' }, 'Chiudi'));
+  primoPiano.setAttribute('aria-label', nome.textContent);
+  primoPiano.showModal();
+  history.pushState({ carta: true }, ''); // così il tasto indietro chiude la carta e non la pagina
+});
+primoPiano.addEventListener('click', () => primoPiano.close());
+primoPiano.addEventListener('close', () => { if (history.state?.carta) history.back(); });
+addEventListener('popstate', () => primoPiano.close());
+
 let ultimoGiro = 0;
 async function mostra(spostaFocus) {
   const giro = ++ultimoGiro;
+  nascondiAccanto();
   const { hash } = location;
   const cornice = hash === '' || hash === '#' ? paginaHome : paginaInterna;
   app.replaceChildren(cornice(el('p', { class: 'caricamento' }, 'Caricamento…')));

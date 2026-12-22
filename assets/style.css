@@ -134,8 +134,25 @@ summary::after {
 .magie { color: var(--magie); }
 .trappole { color: var(--trappole); }
 .gruppo .carte { margin-top: .25rem; }
-.carte li { display: grid; grid-template-columns: 1.125rem 1fr; padding-block: .1875rem; font-size: 1rem; line-height: 1.35; }
+.carte li { display: grid; grid-template-columns: 1.125rem 1fr; font-size: 1rem; line-height: 1.35; }
+.carte li > * { padding-block: .1875rem; }
 .copie { color: var(--spento); font-variant-numeric: tabular-nums; }
+.nome { justify-self: start; color: inherit; text-decoration: none; }
+.aiuto { margin-top: 1.25rem; font-size: .9375rem; text-align: center; color: var(--spento); }
+
+/* La carta grande: accanto al nome col mouse, in primo piano con un clic o un tocco. */
+.accanto img, .primo-piano img { width: 100%; border-radius: 6px; background: var(--rilievo); }
+.accanto {
+  position: fixed; z-index: 1; width: min(28rem, (100vh - 3rem) * .686); padding: .75rem; border-radius: 10px;
+  background: var(--fondo); box-shadow: 0 8px 32px rgb(0 0 0 / .6); pointer-events: none;
+}
+.primo-piano {
+  width: min(100vw - 1rem, (100dvh - 6rem) * .686); max-width: none; max-height: none;
+  margin: auto; padding: 0; border: 0; background: none; text-align: center; cursor: pointer;
+}
+.primo-piano::backdrop { background: rgb(0 0 0 / .9); }
+.primo-piano .bottone { margin-top: .5rem; background: var(--rilievo); }
+html:has(.primo-piano[open]) { overflow: hidden; }
 
 /* Stati */
 .messaggio { padding-block: 3rem; }
@@ -147,6 +164,7 @@ summary::after {
 
 @media (hover: hover) {
   .voce:hover, summary:hover { background: var(--rilievo); }
+  .nome:hover { color: var(--accento); text-decoration: underline; text-underline-offset: .2em; }
   .recente:hover { background: #323238; }
   .bottone:hover { background: #F8CFA6; }
   .bottone.secondario:hover { background: rgb(242 174 112 / .24); }
@@ -173,7 +191,7 @@ summary::after {
   /* Righe più fitte: la lista entra quasi tutta in uno schermo. */
   .lista { row-gap: 1.5rem; margin-top: 1.5rem; }
   .gruppo { margin-top: .875rem; }
-  .carte li { padding-block: .0625rem; }
+  .carte li > * { padding-block: .0625rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {

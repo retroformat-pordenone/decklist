@@ -56,8 +56,8 @@ function listaMazzo(mazzo) {
     main.length ? el('section', { class: 'main' }, intestazione('h3', 'Main deck', conta(main)),
       ...gruppi.map(([nome, carte]) =>
         el('div', { class: 'gruppo' }, intestazione('h4', nome, conta(carte), `tipo ${nome.toLowerCase()}`), elencoCarte(carte)))) : null,
-    extra.length ? el('section', null, intestazione('h3', 'Extra deck', conta(extra)), elencoCarte(extra)) : null,
-    side.length ? el('section', null, intestazione('h3', 'Side deck', conta(side)), elencoCarte(side)) : null);
+    extra.length ? el('section', { class: 'extra' }, intestazione('h3', 'Extra deck', conta(extra)), elencoCarte(extra)) : null,
+    side.length ? el('section', { class: 'side' }, intestazione('h3', 'Side deck', conta(side)), elencoCarte(side)) : null);
 }
 
 // Bottoni e carte di un mazzo.
@@ -118,10 +118,16 @@ function paginaInterna(...contenuto) {
 // Conta la data del torneo, non quando è stato caricato.
 const dalPiuRecente = elementi => [...elementi ?? []].sort((a, b) => b.data.localeCompare(a.data));
 
+// Il colore del formato è in style.css.
+function dataLuogoFormato({ data, luogo, formato }) {
+  return el('p', { class: 'etichetta' }, dettagli(dataItaliana(data), luogo),
+    ...formato ? [' · ', el('span', { class: 'formato', 'data-formato': formato }, formato)] : []);
+}
+
 function voce(tipo, elemento, riga, recente) {
   return el('li', null, el('a', { class: recente ? 'voce recente' : 'voce', href: `#${tipo}/${elemento.id}` },
     recente ? el('p', { class: 'etichetta segno' }, 'Ultimo torneo') : null,
-    el('p', { class: 'etichetta' }, dettagli(dataItaliana(elemento.data), elemento.luogo, elemento.formato)),
+    dataLuogoFormato(elemento),
     el('h3', null, elemento.titolo),
     riga ? el('p', { class: 'conteggi' }, riga) : null));
 }
@@ -143,7 +149,7 @@ function vistaHome(indice) {
 
 function testataDettaglio(dati, ...altro) {
   return el('div', { class: 'titolo' },
-    el('p', { class: 'etichetta' }, dettagli(dataItaliana(dati.data), dati.luogo, dati.formato)),
+    dataLuogoFormato(dati),
     el('h1', null, dati.titolo), ...altro);
 }
 

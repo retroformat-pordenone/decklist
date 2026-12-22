@@ -7,13 +7,17 @@
   --fondo: #18181B;
   --superficie: #232327;
   --rilievo: #2E2E34; /* testata del mazzo aperto, passaggio del mouse */
-  --testo: #F4F4F5;
-  --azzurro: #93C5FD;
-  --ambra: #F59E0B; /* solo per il piazzamento */
-  --tenue: #D4D4D8;
-  --spento: #A1A1AA;
+  --testo: #F6EBD9;
+  --accento: #F2AE70;
+  --evidenza: #F97316; /* solo per il piazzamento */
+  --tenue: #DCD2C2;
+  --spento: #A89E90;
   --zinco: #71717A;
-  /* Tipi di carta, come i bordi delle carte. L'arancio resta distinto dall'ambra. */
+  /* Barre delle sezioni del mazzo. */
+  --main: #A970F0;
+  --side: #22B8D8;
+  --extra: #E14B2E;
+  /* Tipi di carta, come i bordi delle carte. */
   --mostri: #F2A27E;
   --magie: #5FD0AC;
   --trappole: #F291C4;
@@ -28,21 +32,31 @@ h1, h2, h3 { font-weight: 700; line-height: 1.12; text-wrap: balance; overflow-w
 h1 { font-size: clamp(2.25rem, 1.6rem + 2.8vw, 3.5rem); letter-spacing: -0.01em; }
 h1:focus { outline: none; }
 ul { list-style: none; padding: 0; }
-a { color: var(--azzurro); }
+a { color: var(--accento); }
 img { display: block; height: auto; filter: drop-shadow(0 2px 6px rgb(0 0 0 / .35)); }
-:focus-visible { outline: 2px solid var(--azzurro); outline-offset: 3px; border-radius: 6px; }
+:focus-visible { outline: 2px solid var(--accento); outline-offset: 3px; border-radius: 6px; }
 
 .pagina { max-width: 46rem; margin-inline: auto; padding: 1.5rem 1rem 4rem; text-align: center; }
 
 .etichetta { font-size: .875rem; font-weight: 600; letter-spacing: .09em; text-transform: uppercase; color: var(--spento); }
-.posto { color: var(--ambra); }
+.posto { color: var(--evidenza); }
+.formato { color: var(--testo); } /* formato non in elenco */
+[data-formato="Goat" i] { color: #F9A8D4; }
+[data-formato="Edison" i] { color: #FDE047; }
+[data-formato="Tengu" i] { color: #4ADE80; }
+[data-formato="Redu" i] { color: #F87171; }
+[data-formato="HAT" i] { color: #67E8F9; }
+[data-formato="Perfect Circle" i] { color: #C084FC; }
 .conteggi { color: var(--tenue); font-variant-numeric: tabular-nums; }
 
 .sezione {
   display: flex; align-items: center; gap: .625rem;
   font-size: 1rem; font-weight: 600; letter-spacing: .09em; text-transform: uppercase;
 }
-.sezione::before { content: ""; width: 4px; height: 1.125em; background: var(--azzurro); }
+.sezione::before { content: ""; width: 4px; height: 1.125em; background: var(--barra, var(--accento)); }
+.main { --barra: var(--main); }
+.side { --barra: var(--side); }
+.extra { --barra: var(--extra); }
 .sezione .numero { margin-left: auto; color: var(--tenue); font-variant-numeric: tabular-nums; }
 
 /* Home: con pochi tornei resta al centro dello schermo, poi cresce verso il basso. */
@@ -60,10 +74,10 @@ img { display: block; height: auto; filter: drop-shadow(0 2px 6px rgb(0 0 0 / .3
   background: var(--superficie); color: inherit; text-decoration: none;
   transition: background-color .15s;
 }
-.voce h3 { margin-block: .5rem; font-size: 1.75rem; color: var(--azzurro); }
+.voce h3 { margin-block: .5rem; font-size: 1.75rem; color: var(--accento); }
 .recente { padding-block: 2rem; background: var(--rilievo); }
 .recente h3 { font-size: 2.125rem; }
-.segno { width: fit-content; margin: 0 auto 1rem; padding: .25rem .75rem; border-radius: 6px; background: rgb(147 197 253 / .14); color: var(--azzurro); }
+.segno { width: fit-content; margin: 0 auto 1rem; padding: .25rem .75rem; border-radius: 6px; background: rgb(242 174 112 / .14); color: var(--accento); }
 .vuoto { font-size: 1.375rem; }
 
 /* Torneo e showcase */
@@ -87,11 +101,11 @@ summary::-webkit-details-marker { display: none; }
 summary > * { grid-column: 1; }
 summary::after {
   content: ""; grid-area: 1 / 2 / span 3; width: .625rem; height: .625rem; margin-right: .25rem;
-  border: solid var(--azzurro); border-width: 0 2px 2px 0; transform: translateY(-25%) rotate(45deg);
+  border: solid var(--accento); border-width: 0 2px 2px 0; transform: translateY(-25%) rotate(45deg);
 }
 [open] > summary { border-radius: 6px 6px 0 0; background: var(--rilievo); }
 [open] > summary::after { transform: translateY(25%) rotate(225deg); }
-.mazzo h2 { font-size: 1.625rem; color: var(--azzurro); }
+.mazzo h2 { font-size: 1.625rem; color: var(--accento); }
 .mazzo .conteggi { font-size: .9375rem; }
 
 .contenuto { padding: 1.25rem 1.25rem 1.75rem; }
@@ -103,11 +117,11 @@ summary::after {
 .bottone {
   display: inline-flex; align-items: center; justify-content: center;
   min-height: 46px; padding: .5rem 1rem; border: 0; border-radius: 6px;
-  background: var(--azzurro); color: var(--fondo);
+  background: var(--accento); color: var(--fondo);
   font: inherit; font-weight: 700; white-space: nowrap; text-decoration: none; cursor: pointer;
   transition: background-color .15s, transform .1s;
 }
-.bottone.secondario { background: rgb(147 197 253 / .14); color: var(--azzurro); }
+.bottone.secondario { background: rgb(242 174 112 / .14); color: var(--accento); }
 .bottone:active { transform: translateY(1px); }
 
 .lista { display: grid; gap: 2.25rem; margin-top: 2rem; }
@@ -132,9 +146,9 @@ summary::after {
 
 @media (hover: hover) {
   .voce:hover, summary:hover { background: var(--rilievo); }
-  .recente:hover { background: #37373E; }
-  .bottone:hover { background: #BFDBFE; }
-  .bottone.secondario:hover { background: rgb(147 197 253 / .24); }
+  .recente:hover { background: #323238; }
+  .bottone:hover { background: #F8CFA6; }
+  .bottone.secondario:hover { background: rgb(242 174 112 / .24); }
 }
 
 @media (min-width: 40rem) {

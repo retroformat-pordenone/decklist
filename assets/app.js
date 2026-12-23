@@ -3,6 +3,7 @@ const annuncio = document.getElementById('annuncio');
 const NOME = 'Retroformat Pordenone';
 const TITOLO_HOME = document.title;
 const RELEASE = 'https://api.github.com/repos/retroformat-pordenone/decklist/releases/tags/';
+const CARTE = 'https://retroformat-pordenone.github.io/retro-cards/'; // una <passcode>.webp per carta
 const GRUPPI = [['mostri', 'Mostri'], ['magie', 'Magie'], ['trappole', 'Trappole']];
 
 // I testi entrano sempre come nodi di testo, mai come HTML.
@@ -48,7 +49,7 @@ function intestazione(livello, titolo, numero, classe = 'sezione') {
 function elencoCarte(carte) {
   return el('ul', { class: 'carte', lang: 'en' }, ...carte.map(([copie, nome, id]) =>
     el('li', null, el('span', { class: 'copie' }, String(copie)), ' ',
-      el('a', { class: 'nome', href: `carte/${id}.webp`, 'aria-haspopup': 'dialog' }, nome))));
+      el('a', { class: 'nome', href: `${CARTE}${id}.webp`, 'aria-haspopup': 'dialog' }, nome))));
 }
 
 function listaMazzo(mazzo) {
